@@ -1,0 +1,14 @@
+[
+  {
+    "question": "What should an employee do after receiving a customer complaint?",
+    "ground_truth": "Log the complaint and notify their supervisor."
+  },
+  {
+    "question": "What is the unit price of the Standard Widget (WS-100)?",
+    "ground_truth": "$10.00"
+  },
+  {
+    "question": "How many units are in a case of the Premium Widget (WP-200)?",
+    "ground_truth": "12 units"
+  }
+]
